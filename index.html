@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tecnoparque Nodo Medellín · SENA — Portafolio 2026</title>
+<meta name="description" content="Presentación interactiva en 3D de Tecnoparque Nodo Medellín (SENA): 4 líneas programáticas, 8 líneas tecnológicas y su ruta de acompañamiento a proyectos de base tecnológica.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="shade"></div>
+<div id="loader"><div class="ld"><span>TP</span><i></i></div><p>Preparando el campus de Tecnoparque…</p></div>
+
+<header id="hud">
+  <div class="brand"><svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path d="M20 3l14 8v18l-14 8-14-8V11z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M20 11l7 4v10l-7 4-7-4V15z" fill="currentColor" opacity=".9"/></svg><b>TECNOPARQUE</b><span>Nodo Medellín · SENA</span></div>
+  <nav id="sections" aria-label="Secciones"></nav>
+  <div class="hudr"><button id="b-play" title="Recorrido automático (P)">▶</button><button id="b-notes" title="Notas (N)">N</button><button id="b-ov" title="Vista general (O)">▦</button><button id="b-fs" title="Pantalla completa (F)">⛶</button></div>
+</header>
+
+<main id="ui">
+
+<!-- 0 · PORTADA -->
+<section class="slide ui-L" data-title="Portada"
+ data-notes="Apertura. Al fondo está el campus 3D de Tecnoparque: la plaza central (con sus 4 alas) es SENNOVA y sus líneas programáticas, y alrededor hay 8 pabellones, uno por cada línea tecnológica. Un camino lleva al proceso de acompañamiento, la ruta del proyecto y los beneficios. Avanza con las flechas y la cámara recorre el campus.">
+  <div class="panel w48 plain">
+    <div class="kicker rv">RED TECNOPARQUE · SENNOVA · SENA</div>
+    <h1 class="rv" id="h1">Tecnoparque<br>Nodo Medellín</h1>
+    <p class="lead rv">Acompañamos a emprendedores, aprendices, instructores y grupos de investigación a convertir ideas en proyectos de base tecnológica.</p>
+    <div class="stats rv">
+      <div><b data-count="4">4</b><span>líneas programáticas</span></div>
+      <div><b data-count="8">8</b><span>líneas tecnológicas</span></div>
+      <div><b data-count="23">23</b><span>nodos a nivel nacional</span></div>
+    </div>
+    <div class="chips8 rv" id="chips8"></div>
+    <p class="hint rv mono">→ avanzar · ← volver · O vista general · P recorrido automático</p>
+  </div>
+</section>
+
+<!-- 1 · SENNOVA / LÍNEAS PROGRAMÁTICAS -->
+<section class="slide ui-R" data-title="SENNOVA · Líneas programáticas"
+ data-notes="SENNOVA articula cuatro líneas programáticas: Tecnoacademia, Servicios Tecnológicos, Investigación Aplicada y Fomento & Modernización. Son las 4 alas del edificio central de la plaza del campus 3D.">
+  <div class="panel w48">
+    <div class="kicker rv">01 / SENNOVA</div>
+    <h2 class="rv">Cuatro líneas <span class="hl">programáticas</span></h2>
+    <p class="lead sm rv">El Sistema Nacional de Innovación, Tecnología e Investigación para la Formación Profesional (SENNOVA) articula la gestión del conocimiento del SENA a través de estas líneas.</p>
+    <div class="tabs3 rv" id="prog-tabs"></div>
+  </div>
+</section>
+
+<!-- 2 · QUÉ ES TECNOPARQUE -->
+<section class="slide ui-B" data-title="Qué es Tecnoparque"
+ data-notes="Tecnoparque Colombia es la línea programática de Servicios Tecnológicos del SENA que acompaña, con sus 23 nodos a nivel nacional, el desarrollo de proyectos de base tecnológica (PBT) hasta convertirlos en prototipos o productos precomerciales.">
+  <div class="panel wide">
+    <div class="kicker rv">02 / QUÉ ES TECNOPARQUE</div>
+    <h2 class="rv">Del laboratorio al <span class="hl">prototipo</span></h2>
+    <p class="lead rv">Tecnoparque es la línea de Servicios Tecnológicos del SENA: acompaña a sus usuarios en el desarrollo de Proyectos de Base Tecnológica (PBT), dando acceso a laboratorios, equipos y expertos en 8 líneas tecnológicas, desde la idea hasta el prototipo o producto precomercial.</p>
+    <p class="hintr mono rv">Red Tecnoparque Nacional · 23 nodos · www.redtecnoparque.com</p>
+  </div>
+</section>
+
+<!-- 3 · GRUPO DE VALOR Y TALENTOS -->
+<section class="slide ui-L" data-title="Grupo de valor y Talentos"
+ data-notes="El grupo de valor de Tecnoparque son empresas y emprendedores, aprendices e instructores, y grupos de investigación. 'Talentos' son las personas naturales o jurídicas que desarrollan Proyectos de Base Tecnológica en la Red.">
+  <div class="panel w54">
+    <div class="kicker rv">03 / GRUPO DE VALOR</div>
+    <h2 class="rv sm2">¿Quién puede <span class="hl">participar</span>?</h2>
+    <div class="cards3 rv">
+      <div class="card" style="--lc:#2F8FD8"><span class="ic">E</span><h3>Empresas y Emprendedores</h3><p>Pueden acceder al acompañamiento para proyectos de base tecnológica.</p></div>
+      <div class="card" style="--lc:#00AD00"><span class="ic">A</span><h3>Aprendices e Instructores</h3><p>Comunidad SENA que desarrolla proyectos como parte de su formación.</p></div>
+      <div class="card" style="--lc:#6639B6"><span class="ic">I</span><h3>Grupos de Investigación</h3><p>Internos y externos, que aportan procesos de investigación aplicada.</p></div>
+    </div>
+    <p class="hint rv">Talentos: personas naturales o jurídicas que desarrollan un Proyecto de Base Tecnológica en la Red Tecnoparque.</p>
+  </div>
+</section>
+
+<!-- 4 · ETAPA PRODUCTIVA -->
+<section class="slide ui-R" data-title="Opciones de etapa productiva"
+ data-notes="Los aprendices pueden desarrollar su proyecto en Tecnoparque bajo cuatro opciones de etapa productiva: contrato de aprendizaje, proyecto productivo, pasantía o proyecto formativo.">
+  <div class="panel w46">
+    <div class="kicker rv">04 / ETAPA PRODUCTIVA</div>
+    <h2 class="rv">Opciones de <span class="hl">etapa productiva</span></h2>
+    <p class="lead sm rv">Así puede un aprendiz vincular su proyecto en Tecnoparque a su proceso de formación.</p>
+    <div class="needs rv" id="etapas"></div>
+  </div>
+</section>
+
+<!-- 5 · CATÁLOGO -->
+<section class="slide ui-L" data-title="Catálogo: 8 líneas tecnológicas" data-notes="Catálogo completo: ocho líneas tecnológicas de la Red Tecnoparque. Pasa el cursor sobre una tarjeta para ver su pabellón iluminado en el campus; haz clic para viajar a esa línea.">
+  <div class="panel w44">
+    <div class="kicker rv">05 / CATÁLOGO</div><h2 class="rv sm2">Ocho líneas <span class="hl">tecnológicas</span></h2><p class="hintr mono rv">Pasa el cursor · clic para viajar</p>
+    <div class="cat8 rv" id="cat8"></div>
+  </div>
+</section>
+
+<!-- 6–13 · LÍNEAS TECNOLÓGICAS (se generan desde js/data.js) -->
+
+<!-- 14 · PROCESO DE ACOMPAÑAMIENTO -->
+<section class="slide ui-B" data-title="Proceso de acompañamiento"
+ data-notes="Proceso de acompañamiento en seis pasos: charla informativa, registro y postulación, taller de co-creación, comité de ideas, desarrollo del Proyecto de Base Tecnológica y, finalmente, prototipos y productos. Pulsa cada paso o usa el botón de reproducir.">
+  <div class="panel wide">
+    <div class="head rv"><div><div class="kicker">06 / PROCESO DE ACOMPAÑAMIENTO</div><h2>De la idea al prototipo</h2></div><button class="ghost" id="met-play">▶ Recorrer los 6 pasos</button></div>
+    <ol class="steps5 rv" id="met-steps"></ol>
+  </div>
+</section>
+
+<!-- 15 · RUTA DEL PROYECTO -->
+<section class="slide ui-R" data-title="Ruta del proyecto"
+ data-notes="Ruta del Proyecto de Base Tecnológica, en cuatro fases: inicio (15 días, asignación de propiedad intelectual y talentos), planeación (15 días, cronograma y estado del arte), ejecución (presentación de resultados) y cierre (finalización, de TRL 6 a TRL 7 u 8).">
+  <div class="panel w48">
+    <div class="kicker rv">07 / RUTA DEL PROYECTO</div>
+    <h2 class="rv">De inicio a <span class="hl">cierre</span></h2>
+    <div class="list4 rv" id="ruta-list"></div>
+  </div>
+</section>
+
+<!-- 16 · BENEFICIOS -->
+<section class="slide ui-L" data-title="Beneficios"
+ data-notes="Beneficios de participar en Tecnoparque: acceso a laboratorios e infraestructura, asesoría de expertos, materiales para el proyecto, acompañamiento sin costo, y propiedad intelectual y derechos patrimoniales exclusivos del talento.">
+  <div class="panel w48">
+    <div class="kicker rv">08 / BENEFICIOS</div>
+    <h2 class="rv">¿Qué <span class="hl">ganas</span>?</h2>
+    <div class="list4 rv" id="ben-list"></div>
+  </div>
+</section>
+
+<!-- 17 · CONTACTO / CIERRE -->
+<section class="slide ui-T" data-title="Conversemos sobre tu proyecto"
+ data-notes="Cierre y llamado a la acción: conversemos sobre tu proyecto de base tecnológica. Dirección Carrera 46 #56-11, Edificio Tecnoparque, piso 7, Medellín. Horario de atención lunes a viernes. Las banderas de la puerta del campus ondean para despedir.">
+  <div class="panel w58 center plain">
+    <div class="kicker rv">TECNOPARQUE NODO MEDELLÍN</div>
+    <h2 class="big rv">Convirtamos tu idea<br><span class="hl">en un prototipo.</span></h2>
+    <p class="lead rv">Carrera 46 #56-11, Edificio Tecnoparque, piso 7 · Medellín, Colombia<br>Lunes a viernes · 8:30 a.m.–12:00 m. y 2:00 p.m.–4:00 p.m.</p>
+    <div class="cta rv" id="cta"></div>
+  </div>
+</section>
+
+</main>
+
+<div id="trname" aria-live="polite"></div>
+<div id="notes" hidden><b>Notas</b><p></p></div>
+<div id="overview" hidden></div>
+<footer id="bar"><button id="prev" aria-label="Anterior">❮</button><div id="prog"><i></i></div><span id="count" class="mono">01 / 18</span><button id="next" aria-label="Siguiente">❯</button></footer>
+
+<script src="js/three.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/deck.js"></script>
+</body>
+</html>
